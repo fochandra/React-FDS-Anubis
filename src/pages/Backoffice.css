@@ -1,0 +1,381 @@
+.backoffice-page,
+.backoffice-dashboard-page {
+  min-height: 100vh;
+  padding: 40px 0;
+  background: radial-gradient(circle at top left, rgba(212, 175, 55, 0.12), transparent 35%),
+    linear-gradient(180deg, var(--black-1), var(--black-2));
+  color: white;
+}
+
+.backoffice-login-card {
+  width: min(460px, 92%);
+  margin: 40px auto;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 14px;
+  padding: 32px;
+}
+
+.backoffice-login-card h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: var(--gold-1);
+}
+
+.backoffice-login-card p {
+  color: var(--text-soft);
+  margin-bottom: 22px;
+  line-height: 1.6;
+}
+
+.backoffice-form {
+  display: grid;
+  gap: 10px;
+}
+
+.backoffice-form label {
+  font-size: 0.92rem;
+  color: #f4f4f4;
+}
+
+.backoffice-form input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  margin-bottom: 8px;
+}
+
+.backoffice-form input:focus {
+  outline: none;
+  border-color: var(--gold-1);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.16);
+}
+
+.backoffice-form button {
+  margin-top: 8px;
+}
+
+.backoffice-link {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--gold-2);
+  text-decoration: none;
+}
+
+.backoffice-link:hover {
+  color: #fff5cc;
+}
+
+.backoffice-error {
+  margin-top: 14px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(211, 47, 47, 0.4);
+  background: rgba(211, 47, 47, 0.12);
+  color: #f58f8f;
+}
+
+.backoffice-dashboard-container {
+  width: min(1200px, 94%);
+  margin: 0 auto;
+}
+
+.backoffice-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.backoffice-header h1 {
+  font-size: 2rem;
+  color: var(--gold-1);
+}
+
+.backoffice-header p {
+  margin-top: 4px;
+  color: var(--text-soft);
+}
+
+.backoffice-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.metric-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.14);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.metric-card h3 {
+  font-size: 0.92rem;
+  color: var(--text-soft);
+  margin-bottom: 10px;
+}
+
+.metric-card p {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--gold-1);
+}
+
+.backoffice-charts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.chart-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.14);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.chart-card h2 {
+  font-size: 1.08rem;
+  color: var(--gold-2);
+  margin-bottom: 12px;
+}
+
+.chart-bars {
+  display: grid;
+  gap: 10px;
+}
+
+.chart-row {
+  display: grid;
+  grid-template-columns: 110px 1fr 28px;
+  align-items: center;
+  gap: 8px;
+}
+
+.chart-label {
+  font-size: 0.86rem;
+  color: #e7e7e7;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chart-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+}
+
+.chart-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold-1), var(--gold-2));
+}
+
+.chart-fill.secondary {
+  background: linear-gradient(90deg, #f6e27a, #d4af37);
+}
+
+.chart-value {
+  text-align: right;
+  font-size: 0.82rem;
+  color: var(--gold-2);
+}
+
+.backoffice-table-section {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(212, 175, 55, 0.14);
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.backoffice-table-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.table-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.export-btn {
+  padding: 8px 12px;
+  font-size: 0.86rem;
+}
+
+.backoffice-table-header h2 {
+  font-size: 1.35rem;
+  color: #fff;
+}
+
+.backoffice-table-header select,
+.status-select {
+  padding: 8px 10px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  border-radius: 8px;
+  background: rgba(15, 15, 22, 0.95);
+  color: #fff;
+}
+
+.backoffice-table-wrap {
+  overflow-x: auto;
+}
+
+.backoffice-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 0;
+  table-layout: auto;
+}
+
+.backoffice-table th,
+.backoffice-table td {
+  padding: 10px 10px;
+  text-align: left;
+  vertical-align: top;
+  line-height: 1.35;
+}
+
+.backoffice-table tbody tr {
+  border-bottom: 1px solid rgba(212, 175, 55, 0.12);
+}
+
+.backoffice-table th {
+  color: var(--gold-2);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.backoffice-table td {
+  color: #e8e8e8;
+  font-size: 0.92rem;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.notes-cell {
+  white-space: normal;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-height: 1.35;
+}
+
+.admin-notes-cell {
+  white-space: normal;
+  overflow: visible;
+}
+
+.admin-note-editor {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.admin-notes-cell textarea {
+  width: 110px;
+  min-width: 90px;
+  max-width: 200px;
+  min-height: 36px;
+  max-height: 120px;
+  padding: 8px 10px;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 8px;
+  background: rgba(15, 15, 22, 0.95);
+  color: #f2f2f2;
+  resize: both;
+}
+
+.admin-notes-cell textarea:focus {
+  outline: none;
+  border-color: var(--gold-1);
+  box-shadow: 0 0 0 2px rgba(212, 175, 55, 0.14);
+}
+
+.save-note-btn {
+  margin-top: 0;
+  margin-left: auto;
+  min-width: 64px;
+  height: 36px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.32);
+  background: rgba(212, 175, 55, 0.12);
+  color: var(--gold-2);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.save-note-btn:hover {
+  background: rgba(212, 175, 55, 0.2);
+}
+
+.backoffice-loading,
+.backoffice-empty {
+  color: var(--text-soft);
+  padding: 12px 2px;
+}
+
+@media (max-width: 960px) {
+  .backoffice-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .backoffice-charts {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .backoffice-login-card {
+    padding: 24px 18px;
+  }
+
+  .backoffice-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .backoffice-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .table-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .backoffice-table-section {
+    padding: 14px;
+  }
+
+  .chart-row {
+    grid-template-columns: 88px 1fr 24px;
+  }
+
+  .admin-note-editor {
+    flex-direction: column;
+  }
+
+  .save-note-btn {
+    width: 100%;
+    height: 36px;
+  }
+}

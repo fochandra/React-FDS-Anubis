@@ -1,0 +1,42 @@
+.legal-page {
+  padding: 3rem 0;
+}
+
+.legal-content {
+  margin-top: 2rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 2rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.legal-content section h2 {
+  margin-bottom: 0.75rem;
+  color: var(--gold-2);
+  font-size: 1.2rem;
+}
+
+.legal-content p,
+.legal-content li {
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+.legal-content ul {
+  padding-left: 1.25rem;
+  margin-top: 0.5rem;
+  display: grid;
+  gap: 0.4rem;
+}
+
+@media (max-width: 768px) {
+  .legal-page {
+    padding: 2rem 0;
+  }
+
+  .legal-content {
+    padding: 1.25rem;
+  }
+}

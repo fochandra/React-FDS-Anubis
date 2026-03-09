@@ -1,0 +1,111 @@
+.footer {
+  background: #0a0a0f;
+  border-top: 1px solid rgba(212, 175, 55, 0.15);
+  margin-top: 80px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding: 60px 0;
+}
+
+.footer-left .footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.footer-logo .anubis-logo {
+  width: 48px;
+  height: 48px;
+  padding: 6px;
+  border-radius: 50%;
+  color: var(--gold-1);
+  background: radial-gradient(
+    circle at 30% 30%,
+    rgba(246, 226, 122, 0.18),
+    rgba(212, 175, 55, 0.06)
+  );
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 0 16px rgba(212, 175, 55, 0.18);
+  animation: footerLogoFloat 3.6s ease-in-out infinite;
+}
+
+.footer-left .footer-logo h3 {
+  background: linear-gradient(90deg, var(--gold-1), var(--gold-2));
+
+  /* ✅ Standard */
+  background-clip: text;
+  color: transparent;
+
+  /* ✅ Webkit */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.footer-left p {
+  color: var(--text-soft);
+  line-height: 1.7;
+  max-width: 360px;
+}
+
+.footer-links h4 {
+  margin-bottom: 14px;
+  color: white;
+}
+
+.footer-links a {
+  display: block;
+  color: #aaa;
+  text-decoration: none;
+  margin-bottom: 10px;
+  transition: 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--gold-2);
+}
+
+.footer-bottom {
+  border-top: 1px solid #151520;
+  text-align: Center;
+  padding: 18px;
+  color: #777;
+  font-size: 14px;
+}
+
+@keyframes footerLogoFloat {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+@media (max-width: 900px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .nav-menu {
+    display: none;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .footer-left p {
+    max-width: 100%;
+  }
+}
